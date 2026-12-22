@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0b09">
+  <meta name="description" content="大明史卷：从洪武开国到甲申之变，以五幕、十六帝、二十八个历史事件与十四个关键词，逐层打开明朝二百七十六年历史。">
+  <title>大明史卷 · 1368—1644</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b84030'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='serif' font-weight='700' font-size='38' fill='%23f3e6ca'%3E明%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/data.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#acts">跳到正文</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ───────────── 顶部导航 ───────────── -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="brand" type="button" data-scroll="top" aria-label="回到页面顶部">
+        <span class="brand-seal" aria-hidden="true">明</span>
+        <span class="brand-text">
+          <strong>大明史卷</strong>
+          <small>1368—1644</small>
+        </span>
+      </button>
+
+      <nav class="primary-nav" aria-label="页面导航">
+        <button type="button" data-scroll="acts">五幕</button>
+        <button type="button" data-scroll="roll">帝系</button>
+        <button type="button" data-scroll="events">大事</button>
+        <button type="button" data-scroll="concepts">辞典</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-palette aria-label="搜索帝王、事件与关键词">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <span>搜索</span>
+          <kbd>/</kbd>
+        </button>
+        <button class="info-btn" type="button" popovertarget="tips-pop" aria-label="阅读提示">?</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 阅读提示 popover -->
+  <div id="tips-pop" class="tips-pop" popover role="note" aria-label="如何读这卷明史">
+    <button class="pop-close" type="button" popovertarget="tips-pop" popovertargetaction="hide" aria-label="关闭阅读提示">×</button>
+    <p class="tips-kicker">READING NOTES</p>
+    <h2>如何读这卷明史</h2>
+    <ol>
+      <li><strong>逐级点开。</strong>从任意一幕、一位皇帝或一件大事进入，在展开的史卷里继续点击帝王、事件和关键词，层层深入。</li>
+      <li><strong>用路径回溯。</strong>顶部面包屑会记录你的探索路径，点击任意一层即可返回；浏览器后退键同样有效。</li>
+      <li><strong>可以搜索。</strong>按 <kbd>/</kbd> 或 <kbd>Ctrl</kbd>+<kbd>K</kbd>，搜索姓名、年号、事件或制度关键词。</li>
+    </ol>
+  </div>
+
+  <main id="main">
+    <!-- ───────────── 首屏 ───────────── -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video-bg" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg">
+          <source src="首页.mp4" type="video/mp4">
+          <source src="assets/hero-clouds.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-dust" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            <span>1368</span><i aria-hidden="true"></i><span>1644</span>
+            <em>十六帝 · 二百七十六年</em>
+          </p>
+          <h1 class="hero-title" id="hero-title" aria-label="大明">
+            <span class="title-cn" aria-hidden="true">大明</span>
+            <span class="title-en" aria-hidden="true">DA MING</span>
+          </h1>
+          <p class="hero-tagline">从洪武开国到甲申之变，<br>一部可以逐层打开的历史。</p>
+          <p class="hero-lede">沿着五幕兴衰、十六位皇帝与二十八件大事，走进这个充满制度设计、权力博弈与时代转折的王朝。每一张卡片都可以点开，每一层都有更深的去向。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#/act/act-1" data-open="act:act-1">
+              <span>从洪武启卷</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <button class="btn btn-ghost" type="button" data-scroll="roll">
+              <span>浏览帝系长卷</span>
+              <span class="btn-dot" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art-glow"></div>
+          <div class="sun-disc">
+            <span class="sun-char">明</span>
+          </div>
+          <svg class="ring-text" viewBox="0 0 520 520" aria-hidden="true">
+            <defs>
+              <path id="ringPath" d="M260,260 m-228,0 a228,228 0 1,1 456,0 a228,228 0 1,1 -456,0"/>
+            </defs>
+            <text>
+              <textPath href="#ringPath" startOffset="0">大明 · 1368—1644 · 十六帝 · 二百七十六年 · 五幕兴衰 · 大明 · 1368—1644 · 十六帝 · 二百七十六年 · 五幕兴衰 ·</textPath>
+            </text>
+          </svg>
+          <span class="hero-year-back" aria-hidden="true">276</span>
+          <span class="hero-seal">史卷</span>
+          <span class="orbit orbit-a"></span>
+          <span class="orbit orbit-b"></span>
+        </div>
+      </div>
+
+      <div class="hero-mountains" aria-hidden="true">
+        <svg viewBox="0 0 1440 360" preserveAspectRatio="none">
+          <path class="mountain-far" d="M0 270 L95 220 L170 245 L280 160 L360 215 L455 130 L560 220 L650 175 L760 250 L860 190 L950 230 L1060 150 L1160 225 L1260 185 L1350 240 L1440 205 L1440 360 L0 360 Z"/>
+          <path class="mountain-mid" d="M0 305 L100 270 L190 285 L290 225 L380 270 L490 215 L590 275 L700 240 L800 295 L900 250 L1000 280 L1120 225 L1220 285 L1330 250 L1440 290 L1440 360 L0 360 Z"/>
+          <path class="mountain-near" d="M0 345 L130 320 L240 332 L355 295 L470 330 L600 305 L730 340 L860 312 L980 338 L1100 305 L1240 338 L1360 318 L1440 332 L1440 360 L0 360 Z"/>
+          <path class="mountain-mist" d="M0 315 Q360 285 720 310 T1440 305 L1440 360 L0 360 Z"/>
+        </svg>
+      </div>
+
+      <div class="hero-footer">
+        <dl class="hero-stats" aria-label="明朝概览">
+          <div><dt>国祚</dt><dd><strong>276</strong><span>年</span></dd></div>
+          <div><dt>皇帝</dt><dd><strong>16</strong><span>位</span></dd></div>
+          <div><dt>年号</dt><dd><strong>17</strong><span>个</span></dd></div>
+          <div><dt>关键事件</dt><dd><strong>28</strong><span>件</span></dd></div>
+          <div><dt>关键词</dt><dd><strong>14</strong><span>条</span></dd></div>
+        </dl>
+        <div class="era-marquee" aria-label="明朝年号">
+          <div class="era-track" id="eraTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── 五幕兴衰 ───────────── -->
+    <section class="section acts" id="acts" aria-labelledby="acts-title">
+      <div class="section-glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>卷一</span> 五幕兴衰</p>
+          <h2 id="acts-title">王朝的五次呼吸</h2>
+          <p class="lede">从开国、鼎盛、转折、改革到崩解——把二百七十六年切成五幕，看清每个时代的核心命题。点击任意一幕，展开它的帝王与大事。</p>
+        </header>
+        <div class="acts-list" id="actsList"></div>
+      </div>
+    </section>
+
+    <!-- ───────────── 帝系长卷 ───────────── -->
+    <section class="section roll" id="roll" aria-labelledby="roll-title">
+      <div class="wrap">
+        <header class="section-head section-head-light reveal">
+          <p class="eyebrow"><span>卷二</span> 帝系长卷</p>
+          <h2 id="roll-title">十六位皇帝，十七个年号</h2>
+          <p class="lede">从布衣天子到煤山末帝，皇位在父子、兄弟与叔侄之间传递。点击任何一位，展开他的时代、选择与困局。</p>
+        </header>
+        <div class="roll-toolbar reveal">
+          <div class="roll-hint">
+            <span class="roll-count">16 位皇帝</span>
+            <span class="roll-dot"></span>
+            <span>左右滑动，或使用箭头</span>
+          </div>
+          <div class="roll-controls">
+            <button class="round-btn" type="button" id="rollPrev" aria-label="向左滚动帝系长卷">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <button class="round-btn" type="button" id="rollNext" aria-label="向右滚动帝系长卷">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="roll-scroller" id="rollScroller" tabindex="0" aria-label="明朝 sixteen 位皇帝横向长卷">
+        <div class="roll-track" id="rollTrack"></div>
+      </div>
+      <div class="wrap">
+        <div class="roll-progress" aria-hidden="true"><span id="rollProgress"></span></div>
+        <p class="roll-note reveal">注：英宗朱祁镇两度在位，先后使用“正统”“天顺”两个年号；因此十六位皇帝共有十七个年号。</p>
+      </div>
+    </section>
+
+    <!-- ───────────── 大事记 ───────────── -->
+    <section class="section events" id="events" aria-labelledby="events-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span>卷三</span> 大事记</p>
+            <h2 id="events-title">二十八个转折瞬间</h2>
+          </div>
+          <p class="lede">不是简单的“哪年发生了什么事”，而是每件事为何发生、如何展开、又把王朝推向何处。点击卡片，进入事件档案。</p>
+        </header>
+
+        <div class="events-toolbar reveal">
+          <div class="filter-row" id="eventFilters" role="group" aria-label="按类别筛选历史事件"></div>
+          <p class="event-count" id="eventCount" aria-live="polite"></p>
+        </div>
+
+        <div class="events-grid" id="eventsGrid"></div>
+
+        <div class="events-more">
+          <button class="btn btn-outline-light" type="button" id="eventsMore">
+            <span>展开全部 28 件大事</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── 关键词辞典 ───────────── -->
+    <section class="section concepts" id="concepts" aria-labelledby="concepts-title">
+      <div class="concept-watermark" aria-hidden="true">明</div>
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>卷四</span> 关键词辞典</p>
+          <h2 id="concepts-title">读懂明朝的十四个底层逻辑</h2>
+          <p class="lede">卫所、内阁、厂卫、一条鞭法、东林党、后金……这些词不只是名词解释，更是理解明朝如何运转、为何失控的钥匙。点击任意词条，再沿关联事件继续深入。</p>
+        </header>
+        <div class="concept-cloud" id="conceptCloud"></div>
+      </div>
+    </section>
+
+    <!-- ───────────── 卷尾 ───────────── -->
+    <section class="epilogue" id="epilogue" aria-labelledby="epilogue-title">
+      <div class="epilogue-inner reveal">
+        <p class="eyebrow"><span>卷尾</span> 余思</p>
+        <h2 id="epilogue-title">历史不是年号的堆叠，<br>而是无数选择留下的回声。</h2>
+        <p>从洪武的集权设计，到永乐的远航与迁都；从土木堡的骤变，到张居正的十年改革；从万历的怠政，到崇祯的煤山孤影——每一个结果，都曾在某个时刻留有别的可能。</p>
+        <div class="epilogue-actions">
+          <button class="btn btn-primary" type="button" data-scroll="top">
+            <span>重新展卷</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+          </button>
+          <button class="btn btn-ghost" type="button" data-palette>
+            <span>搜索全站</span>
+            <kbd>/</kbd>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────────── 页脚 ───────────── -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-seal" aria-hidden="true">明</span>
+        <div>
+          <strong>大明史卷</strong>
+          <p>1368—1644 · 一部可以逐层打开的历史</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <p>资料依据：《明史》《明实录》及通行历史叙述整理；年代采用通行说法，部分事件年份取年号纪年对应公历。</p>
+        <p>这是一个离线可用的科普网页：无需联网、无需安装，所有交互均在本地完成。</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="text-link" data-scroll="top">回到顶部 ↑</button>
+        <button type="button" class="text-link" data-palette>搜索全站</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───────────── 逐层探索：原生 dialog ───────────── -->
+  <dialog class="explorer" id="explorer" aria-label="逐层探索史卷">
+    <div class="ex-shell">
+      <header class="ex-top">
+        <button class="ex-back" type="button" id="exBack" aria-label="返回上一层">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span>上一层</span>
+        </button>
+        <nav class="ex-crumbs" id="exCrumbs" aria-label="探索路径"></nav>
+        <div class="ex-tools">
+          <span class="ex-depth" id="exDepth"></span>
+          <button class="ex-icon" type="button" data-palette aria-label="在史卷中搜索">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          </button>
+          <button class="ex-close" type="button" id="exClose" aria-label="关闭史卷">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+      </header>
+      <div class="ex-scroll" id="exScroll">
+        <div class="ex-stage" id="exStage" tabindex="-1"></div>
+        <p class="ex-foot">点击任意帝王、事件或关键词，继续向下一层探索 · 按 Esc 关闭</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ───────────── 全站搜索：原生 dialog ───────────── -->
+  <dialog class="palette" id="palette" aria-label="全站搜索">
+    <div class="palette-shell">
+      <search class="palette-head">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input id="paletteInput" type="search" placeholder="搜索帝王、年号、事件或关键词…" autocomplete="off" spellcheck="false" aria-label="输入搜索关键词">
+        <kbd>ESC</kbd>
+      </search>
+      <div class="palette-results" id="paletteResults" role="listbox" aria-label="搜索结果"></div>
+      <div class="palette-foot">
+        <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+        <span><kbd>Enter</kbd> 打开</span>
+        <span class="palette-tip">试试：朱元璋 · 靖难 · 一条鞭法</span>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="sr-only" id="liveRegion" aria-live="polite" aria-atomic="true"></div>
+  <noscript>
+    <div class="noscript">本网页需要启用 JavaScript 才能逐层展开史卷内容。</div>
+  </noscript>
+</body>
+</html>
